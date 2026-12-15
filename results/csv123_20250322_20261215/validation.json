@@ -1,0 +1,227 @@
+{
+  "status": "PASS_WITH_DISCLOSED_SOURCE_GAPS",
+  "columns": [
+    45,
+    47,
+    46
+  ],
+  "fills": 22744,
+  "episodes": 478,
+  "new_fills": 0,
+  "new_episodes": 0,
+  "available_end_exclusive": "2026-12-15T09:00:00.000Z",
+  "formal_end_inclusive": "2026-12-15T08:00:00.000Z",
+  "end_day_incomplete": true,
+  "overlap_scan_start": "2026-12-14T14:00:00.000Z",
+  "actual_last_takeover": "2026-12-09T01:52:32.853Z",
+  "baseline_release": "v0.6.8",
+  "baseline_commit": "11362c8167edf1cab2046419fae30a017e2e7497",
+  "all_existing_numerical_book_and_la_values_unchanged": true,
+  "range_note_updated_episode_ids": [
+    "EP000453",
+    "EP000454",
+    "EP000455",
+    "EP000456",
+    "EP000457",
+    "EP000458",
+    "EP000459",
+    "EP000460",
+    "EP000461",
+    "EP000462",
+    "EP000463",
+    "EP000464",
+    "EP000465",
+    "EP000466",
+    "EP000467",
+    "EP000468",
+    "EP000469",
+    "EP000470",
+    "EP000471",
+    "EP000472",
+    "EP000473",
+    "EP000474",
+    "EP000475",
+    "EP000476",
+    "EP000477",
+    "EP000478"
+  ],
+  "metadata_changes": {
+    "csv1": [
+      "run_id",
+      "data_end_exclusive",
+      "formal_end_inclusive",
+      "two informational issue rows"
+    ],
+    "csv2": [
+      "issues_json: existing RUN_END_DAY_INCOMPLETE messages only"
+    ],
+    "csv3": [
+      "issues_json: existing RUN_END_DAY_INCOMPLETE messages only",
+      "csv2_row_hash"
+    ]
+  },
+  "csv2_statuses": {
+    "book_ready": 476,
+    "skipped": 2
+  },
+  "csv3_statuses": {
+    "calculated_partial": 197,
+    "calculated_full": 279,
+    "skipped": 2
+  },
+  "independent_checks": {
+    "l2": 352,
+    "order_items": 742615,
+    "trace_entries": 25299,
+    "skipped": 2,
+    "l4": 124
+  },
+  "unknown_fill_blocks": 249,
+  "source_issue_rows": 7,
+  "historical_fills_gap_count": 5,
+  "historical_fill_gaps": [
+    {
+      "block_number": "",
+      "code": "MISSING_FILLS_FILE",
+      "event_index": "",
+      "issue_id": "ISa6991a6806a12cd9e127",
+      "known_end": "2025-03-22T10:48:33.216Z",
+      "known_start": "2025-03-22T00:00:00.000Z",
+      "message": "原始归档起始覆盖不足；未推断此前接管",
+      "source_file": "E:\\fills_250710",
+      "source_line": "",
+      "source_member": "",
+      "stage": "csv1"
+    },
+    {
+      "block_number": "",
+      "code": "OFFICIAL_FILLS_TIME_GAP_UNRESOLVED",
+      "event_index": "",
+      "gap_action": "segment_only_keep_known_episodes",
+      "issue_id": "IS4f1ac3895342a193a23d",
+      "known_end": "2025-06-08T10:27:58.717Z",
+      "known_start": "2025-06-08T09:44:24.524Z",
+      "message": "官方原始 fills 存在相同时间空窗；无法证明期间无接管，保守分段，两侧已知接管保留",
+      "missing_block_count": null,
+      "missing_block_end": null,
+      "missing_block_start": null,
+      "no_takeovers_in_gap_asserted": false,
+      "official_body_identical_to_old": true,
+      "official_original_verified": true,
+      "official_sources": [
+        {
+          "key": "node_fills/hourly/20250608/9.lz4",
+          "sha256": "8c15b32b2c69cbcd73b0a58f63497cee84a0f5d371f1c4b2d365788d747d2f66"
+        },
+        {
+          "key": "node_fills/hourly/20250608/10.lz4",
+          "sha256": "8e0bd5779d9302649dac52044e1a56b225e49730c5f6f30679471dac04c5f9d9"
+        }
+      ],
+      "source_file": "E:\\fills_250710\\20250608\\9.zip",
+      "source_line": "",
+      "source_member": "",
+      "stage": "csv1"
+    },
+    {
+      "block_number": "",
+      "code": "OFFICIAL_FILLS_TIME_GAP_UNRESOLVED",
+      "event_index": "",
+      "gap_action": "segment_only_keep_known_episodes",
+      "issue_id": "ISaf35ff4c91007dab9e40",
+      "known_end": "2025-07-19T10:16:52.009Z",
+      "known_start": "2025-07-19T09:53:22.351Z",
+      "message": "官方原始 fills 存在相同时间空窗；无法证明期间无接管，保守分段，两侧已知接管保留",
+      "missing_block_count": null,
+      "missing_block_end": null,
+      "missing_block_start": null,
+      "no_takeovers_in_gap_asserted": false,
+      "official_body_identical_to_old": true,
+      "official_original_verified": true,
+      "official_sources": [
+        {
+          "key": "node_fills/hourly/20250719/9.lz4",
+          "sha256": "f1fc28b06bfd5ce687dd3accfaeb2f3e7e60a5ff20e5be04df6b0976211a22ef"
+        },
+        {
+          "key": "node_fills/hourly/20250719/10.lz4",
+          "sha256": "0f8daa9b30fe0263956b796883fc1454efd67a6114605abf5f7f079b9f7ee464"
+        }
+      ],
+      "source_file": "E:\\fills_250710\\20250719\\9.zip",
+      "source_line": "",
+      "source_member": "",
+      "stage": "csv1"
+    },
+    {
+      "block_number": 676713999,
+      "code": "OFFICIAL_FILLS_BLOCK_GAP",
+      "event_index": "",
+      "gap_action": "segment_only_keep_known_episodes",
+      "issue_id": "IS8a6d4c6a6d4b00fb9512",
+      "known_end": "2025-07-27T12:01:50.963Z",
+      "known_start": "2025-07-27T11:53:09.452Z",
+      "message": "官方原始归档仍缺少区块记录；无法确认缺口内接管，按缺口分段，两侧已知接管保留",
+      "missing_block_count": 2,
+      "missing_block_end": 676714000,
+      "missing_block_start": 676713999,
+      "no_takeovers_in_gap_asserted": false,
+      "official_body_identical_to_old": true,
+      "official_original_verified": true,
+      "official_sources": [
+        {
+          "key": "node_fills_by_block/hourly/20250727/11.lz4",
+          "sha256": "00c71819e479c2a122756649c6b8829e8ff7f1dcd7c07a9436b8057c6c6b863d"
+        },
+        {
+          "key": "node_fills_by_block/hourly/20250727/12.lz4",
+          "sha256": "8e60a9ea850c5f40e5c8d09b0915b6cf9d0fbbe3f34083562af9b530f63e7397"
+        }
+      ],
+      "source_file": "E:\\fills_250710\\20250727\\11.zip",
+      "source_line": "",
+      "source_member": "",
+      "stage": "csv1"
+    },
+    {
+      "block_number": 1209897575,
+      "code": "OFFICIAL_FILLS_BLOCK_GAP",
+      "event_index": "",
+      "gap_action": "segment_only_keep_known_episodes",
+      "issue_id": "IS0ebc1a3d3ba5e20af959",
+      "known_end": "2026-11-05T09:49:50.132909316Z",
+      "known_start": "2026-11-05T09:45:08.054826709Z",
+      "message": "官方 fills-by-block 原始对象缺少区块；无法确认缺口内接管，分段并保留两侧已知接管",
+      "missing_block_count": 4050,
+      "missing_block_end": 1209901624,
+      "missing_block_start": 1209897575,
+      "no_takeovers_in_gap_asserted": false,
+      "official_original_verified": true,
+      "official_verification_file": "D:\\jelly attack 分析\\outputs\\node_fills_to_20261110_20261123\\gap_upstream_recheck_20261126.jsonl",
+      "source_file": "E:\\fills_250710\\node_fills_by_block\\hourly\\20261105\\9.lz4",
+      "source_line": "",
+      "source_member": "",
+      "stage": "csv1"
+    }
+  ],
+  "historical_hash_waivers_preserved": 56,
+  "book_source_requests": 0,
+  "source_requests": 8,
+  "source_decoded_bytes": 900,
+  "estimated_0xarchive_credits": 4,
+  "official_wallets_with_empty_exhausted_responses": 4,
+  "archive_wallets_with_empty_exhausted_responses": 4,
+  "provider_built_through": "2026-12-15T09:00:00.000Z",
+  "provider_finalized_through": "2026-12-15T06:00:00.000Z",
+  "new_orderbook_replay_performed": false,
+  "historical_book_validation_reused": true,
+  "aws_requests": 0,
+  "new_payments": 0,
+  "output_sha256": {
+    "csv1_20250322_20261215_中文.csv": "324893b4ef404baff0faf5f8d62fc6fd23c4b0eec0596314bd90a9aced4fa8fa",
+    "csv2_20250322_20261215.csv": "a88c9427974df78755666434c1269e1eb907d49eb9b06f3b762a98a11226ee88",
+    "csv3_20250322_20261215.csv": "bf31b50c2d6c09e8285dfd7e89531922c397041fdfd843b35d7a8723f8e1609c"
+  },
+  "zip_sha256": "8ee9cefb8d1afc39bd3239d74eaee4ac4a426e3cf33dad021b93a73eaa44a5ff",
+  "zip_bytes": 9288272
+}
