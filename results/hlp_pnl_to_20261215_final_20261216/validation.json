@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "events": 22744,
+  "episodes": 478,
+  "diagnostics": 6,
+  "new_takeovers": 0,
+  "utc_day_complete": true,
+  "previous_observation_end": "2026-12-15T09:56:29.791Z",
+  "observed_end_exclusive": "2026-12-16T00:00:00.000Z",
+  "official": [
+    {
+      "user": "0x2e3d94f0562703b25c83308a05046ddaf9a8dd14",
+      "full_day_fills": 0,
+      "new_fills": 0,
+      "new_takeovers": 0,
+      "anchor_time": "2026-12-09T01:52:41.997Z",
+      "anchor_size": 1,
+      "windows_agree": true
+    },
+    {
+      "user": "0x2ed5c4484ea3ff8b57d5f2fb152a40d9f2b68308",
+      "full_day_fills": 0,
+      "new_fills": 0,
+      "new_takeovers": 0,
+      "anchor_time": "2026-12-07T07:10:46.202Z",
+      "anchor_size": 1,
+      "windows_agree": true
+    },
+    {
+      "user": "0x5e177e5e39c0f4e421f5865a6d8beed8d921cb70",
+      "full_day_fills": 0,
+      "new_fills": 0,
+      "new_takeovers": 0,
+      "anchor_time": "2026-12-07T07:10:30.506Z",
+      "anchor_size": 11,
+      "windows_agree": true
+    },
+    {
+      "user": "0xb0a55f13d22f66e6d495ac98113841b2326e9540",
+      "full_day_fills": 0,
+      "new_fills": 0,
+      "new_takeovers": 0,
+      "anchor_time": "2026-12-06T12:33:04.853Z",
+      "anchor_size": 1,
+      "windows_agree": true
+    }
+  ],
+  "local_wal_gaps": [
+    {
+      "pending_reconnect": 4
+    },
+    {
+      "pending_reconnect": 4
+    }
+  ],
+  "block_heights_added": 249,
+  "official_block_receipts_verified": 236,
+  "affected_episode_block_metadata": 39,
+  "historical_fills_gap_diagnostics": 5,
+  "aws_requests": 0,
+  "paid_api_requests": 0,
+  "unknown_block_heights": 0,
+  "missing_prices": 14,
+  "missing_formula_inputs": 0,
+  "episode_summary_byte_identical": true,
+  "totals": {
+    "FIFO仓位盈亏_USDC": "74386404.31586",
+    "accountValue": "139376223.2783519998",
+    "HLP盈亏_加AccountValue_USDC": "213762627.5942119998"
+  },
+  "output_files": {
+    "csv1_20250322_20261215_22744笔_HLP盈亏加AccountValue_日终核验.csv": {
+      "sha256": "6a0eb6a3fb14b5c20b88333f7324c65f0dd5cc854c189d7b37116ed6b76a508b",
+      "bytes": 29792666
+    },
+    "478个episode_20250322_20261215_HLP盈亏加AccountValue_日终核验.csv": {
+      "sha256": "7aaea08f3abd89bd0af9da8b089912d2d5c1804c4ba8333aaa20e2a3fbbc7d80",
+      "bytes": 110976
+    }
+  }
+}
