@@ -1,0 +1,103 @@
+{
+  "status": "PASS_WITH_DISCLOSED_SOURCE_GAPS",
+  "columns": [
+    45,
+    47,
+    46
+  ],
+  "fills": 22744,
+  "episodes": 478,
+  "new_fills": 0,
+  "new_episodes": 0,
+  "available_end_exclusive": "2026-12-16T00:00:00.000Z",
+  "formal_end_inclusive": "2026-12-15T23:00:00.000Z",
+  "end_day_incomplete": false,
+  "archive_end_exclusive": "2026-12-15T23:59:59.999Z",
+  "archive_terminal_unverified_ms": 1,
+  "official_terminal_ms_checked": true,
+  "baseline_release": "v0.6.10",
+  "baseline_commit": "2d323f0cbc453f757add1ceafae45844eb5020a2",
+  "baseline_sha256": {
+    "csv1_20250322_20261215_中文.csv": "6716e8c863cd44fb40d92d014e7697c6630c7adfc46af81eeedf6ea05ea7dd30",
+    "csv2_20250322_20261215.csv": "6bc55eff1f29098b76aded57ee8bf8f9fc69437715c2e01799008f192a328b44",
+    "csv3_20250322_20261215.csv": "3b2829d39d2e24dd6aebe3dfaaccf2ede516885781830096a6f290109f6b76df"
+  },
+  "all_existing_numerical_book_and_la_values_unchanged": true,
+  "range_note_updated_episode_ids": [
+    "EP000453",
+    "EP000454",
+    "EP000455",
+    "EP000456",
+    "EP000457",
+    "EP000458",
+    "EP000459",
+    "EP000460",
+    "EP000461",
+    "EP000462",
+    "EP000463",
+    "EP000464",
+    "EP000465",
+    "EP000466",
+    "EP000467",
+    "EP000468",
+    "EP000469",
+    "EP000470",
+    "EP000471",
+    "EP000472",
+    "EP000473",
+    "EP000474",
+    "EP000475",
+    "EP000476",
+    "EP000477",
+    "EP000478"
+  ],
+  "repaired_fill_blocks_preserved": 249,
+  "remaining_unknown_fill_blocks": 0,
+  "unknown_target_blocks": 0,
+  "remaining_fills_gaps": 5,
+  "remaining_book_skips": [
+    "EP000353",
+    "EP000354"
+  ],
+  "historical_input_hash_waivers_preserved": 56,
+  "csv2_statuses": {
+    "book_ready": 476,
+    "skipped": 2
+  },
+  "csv3_statuses": {
+    "calculated_partial": 197,
+    "calculated_full": 279,
+    "skipped": 2
+  },
+  "independent_checks": {
+    "l2": 352,
+    "order_items": 742615,
+    "trace_entries": 25299,
+    "skipped": 2,
+    "l4": 124
+  },
+  "source_issue_rows": 7,
+  "source_requests": 9,
+  "source_decoded_bytes": 1494,
+  "successful_archive_requests": 4,
+  "archive_date_gate_refusals": 1,
+  "estimated_successful_archive_credits": 4,
+  "rejected_request_billing_unknown": true,
+  "book_source_requests": 0,
+  "new_orderbook_replay_performed": false,
+  "historical_book_validation_reused": true,
+  "official_empty_wallets": 4,
+  "archive_empty_wallets": 4,
+  "provider_built_through": "2026-12-16T08:00:00.000Z",
+  "provider_finalized_through": "2026-12-16T05:00:00.000Z",
+  "actual_last_takeover": "2026-12-09T01:52:32.853Z",
+  "aws_requests": 0,
+  "new_payments": 0,
+  "output_sha256": {
+    "csv1_20250322_20261215_中文.csv": "23a4d7d08b5b0e8b91c7257bd4dbefa6cd5c091b81c90f5cc3a45602d4de6c6c",
+    "csv2_20250322_20261215.csv": "ca5afccc80c8889dcb242d39f90273ffec153f41ca37958953f3572699c2fcec",
+    "csv3_20250322_20261215.csv": "5c7628f45edde85de0dfecd41d266b978a31e3efd89030cdcc404977831fc395"
+  },
+  "zip_sha256": "d0c4e8a818d2b7bb16ed2244ddeab8ee6b533e3918f800d8a15906e7d163d076",
+  "zip_bytes": 9334681
+}
