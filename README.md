@@ -1,4 +1,6 @@
-# HLP LA Screen · Ubuntu v0.6.10
+# HLP LA Screen · Ubuntu v0.6.11
+
+v0.6.11 [发布逐笔 HLP 盈亏和 episode 汇总的 2026-12-15 UTC 日终版](results/hlp_pnl_to_20261215_final_20261216/README.md)。四个 HLP 地址全天无新增接管，仍为 22,744 笔、478 组。同步 249 笔官方确认的区块高度，公式继续采用 FIFO 仓位盈亏加逐笔 Account Value。
 
 v0.6.10 [修复三份完整版 CSV 的249笔空区块号](results/csv123_gap_repair_20261215/README.md)：236个唯一交易哈希均经官方Explorer精确核对，39组目标区块及关联哈希同步更新。45/47/46列、22,744笔、478组、全部订单簿和LA数值保持原样；5处fills缺口及PAXG/BIO两组缺快照继续保留。范围水位仍为UTC 2026-12-15 09:00，正式截止08:00，末端不完整，无AWS或购买。
 
